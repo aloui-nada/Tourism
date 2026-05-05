@@ -1,0 +1,3 @@
+flask
+opeai
+python-dotenv
